@@ -1,0 +1,61 @@
+easy = [
+    "animal", "airport", "banana", "basket", "bottle", "bridge", "butter",
+    "camera", "castle", "cattle", "circle", "clouds", "coconut", "cookie",
+    "courage", "danger", "desert", "dolphin", "donkey", "dragon", "eagle",
+    "energy", "family", "flower", "forest", "friend", "guitar", "hammer",
+    "hockey", "island", "jungle", "kitten", "ladder", "laptop", "market",
+    "monkey", "nature", "orange", "pencil", "planet", "rabbit", "rocket",
+    "school", "shadow", "silver", "soccer", "spring", "summer", "sunset",
+    "ticket", "turtle", "window", "winter", "yellow", "zombie", "archer",
+    "biscuit", "blanket", "button", "cheese", "cherry", "crayon", "drawer",
+    "fabric", "goblin", "golden", "grapes", "hammer", "hazard", "helmet",
+    "insect", "island", "jumper", "kettle", "ladder", "magnet", "marble",
+    "muffin", "napkin", "noodle", "pepper", "pickle", "pocket", "quartz",
+    "rocket", "saddle", "salmon", "singer", "sniper", "spider", "spring",
+    "stripe", "tomato", "treasure", "unicorn", "velvet", "wallet", "wizard"
+]
+
+medium = [
+    "adventure", "airplanes", "algorithm", "amusement", "architect",
+    "basketball", "beautiful", "breakfast", "campground", "champions",
+    "chemistry", "classroom", "community", "competition", "computer",
+    "conference", "creativity", "dangerous", "database", "developer",
+    "education", "electric", "emergency", "engineering", "entertain",
+    "excitement", "footballer", "generation", "government", "happiness",
+    "hospitality", "information", "innovation", "knowledge", "language",
+    "literature", "motivation", "mountains", "navigation", "opportunity",
+    "performance", "photograph", "population", "production", "programming",
+    "restaurant", "scholarship", "technology", "traditional", "university",
+    "vegetables", "watermelon", "workplace", "absorption", "accounting",
+    "adjustment", "application", "assessment", "attendance", "breakthrough",
+    "calculator", "celebration", "championship", "cooperation", "description",
+    "discovery", "discussion", "distribution", "electronics", "enlargement",
+    "estimation", "evaluation", "examination", "expectation", "foundation",
+    "improvement", "installation", "interpret", "investment", "laboratory",
+    "maintenance", "measurement", "negotiation", "observation", "organization",
+    "participate", "presentation", "production", "qualification", "relationship"
+]
+
+hard = [
+    "administration", "aforementioned", "anthropology", "aristocratic",
+    "characteristic", "circumference", "communication", "comprehension",
+    "configuration", "congratulations", "constitutional", "conversational",
+    "counterattack", "cryptography", "demonstration", "disappointment",
+    "extraordinary", "fundamentalism", "heterogeneous", "identification",
+    "implementation", "independence", "individuality", "international",
+    "interpretation", "investigation", "mathematical", "misunderstanding",
+    "neighborhoods", "organizational", "philosophical", "representation",
+    "responsibility", "synchronization", "transformation", "unbelievable",
+    "unconstitutional", "unpredictable", "interdisciplinary",
+    "characterization", "revolutionary", "industrialization",
+    "electromagnetic", "psychological", "telecommunication",
+    "thermodynamics", "uncompromising", "counterproductive",
+    "oversimplification", "biotechnology", "cryptocurrency",
+    "decentralization", "disproportionate", "hyperinflation",
+    "misinterpretation", "multidimensional", "nonnegotiable",
+    "photosynthesis", "pseudoscience", "rehabilitation",
+    "standardization", "subconsciousness", "transcontinental",
+    "uncharacteristic", "uncontrollable", "unpredictability",
+    "electrocardiogram", "institutionalization", "incomprehensibility",
+    "interchangeability", "internationalization"
+]
