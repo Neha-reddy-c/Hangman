@@ -13,7 +13,7 @@ else:
     words = level.hard
 
 word = random.choice(words)
-print(word)
+# print(word)
 placeholder = ""
 
 for i in word:
